@@ -28,60 +28,60 @@ Each requirement will be mapped to its corresponding test scenarios and test cas
 
 | Requirement ID | Requirement Description | Test Scenario ID | Test Case ID | Coverage Status |
 |---|---|---|---|---|
-| FR-001 | The system shall allow users to log in using valid credentials. | TS-LOGIN-001 | TBD | Covered |
-| FR-002 | The system shall prevent login using invalid credentials. | TS-LOGIN-002 | TBD | Covered |
-| FR-003 | The system shall display an error message when invalid login credentials are entered. | TS-LOGIN-003 | TBD | Covered |
-| FR-004 | The system shall prevent login when the username field is empty. | TS-LOGIN-004 | TBD | Covered |
-| FR-005 | The system shall prevent login when the password field is empty. | TS-LOGIN-005 | TBD | Covered |
-| FR-006 | The system shall display the available products. | TS-PRODUCTS-001 | TBD | Covered |
-| FR-007 | The system shall display product names, images, and prices. | TS-PRODUCTS-002 | TBD | Covered |
-| FR-008 | The system shall allow users to sort products by name in ascending order. | TS-PRODUCTS-003 | TBD | Covered |
-| FR-009 | The system shall allow users to sort products by name in descending order. | TS-PRODUCTS-004 | TBD | Covered |
-| FR-010 | The system shall allow users to sort products by price in ascending order. | TS-PRODUCTS-005 | TBD | Covered |
-| FR-011 | The system shall allow users to sort products by price in descending order. | TS-PRODUCTS-006 | TBD | Covered |
-| FR-012 | The system shall allow users to add and remove products from the cart directly from the Products page and update the cart item count accordingly. | TS-PRODUCTS-007, TS-PRODUCTS-008 | TBD | Covered |
-| FR-013 | The system shall allow users to open a product details page by clicking the product name. | TS-PRODUCT-DETAILS-001 | TBD | Covered |
-| FR-014 | The system shall allow users to open a product details page by clicking the product image. | TS-PRODUCT-DETAILS-002 | TBD | Covered |
-| FR-015 | The system shall display the selected product name, description, image, and price on the product details page. | TS-PRODUCT-DETAILS-003 | TBD | Covered |
-| FR-016 | The system shall allow users to add or remove a product from the cart on the product details page. | TS-PRODUCT-DETAILS-005, TS-PRODUCT-DETAILS-006 | TBD | Covered |
-| FR-017 | The system shall allow users to return to the Products page from the product details page. | TS-PRODUCT-DETAILS-007 | TBD | Covered |
-| FR-018 | The system shall display the correct product information when a product is selected. | TS-PRODUCT-DETAILS-004 | TBD | Covered |
-| FR-019 | The system shall allow users to open the shopping cart. | TS-CART-001 | TBD | Covered |
-| FR-020 | The system shall display all products added to the shopping cart. | TS-CART-002 | TBD | Covered |
-| FR-021 | The system shall display the name, description, and price of each product in the shopping cart. | TS-CART-003 | TBD | Covered |
-| FR-022 | The system shall allow users to remove products from the shopping cart. | TS-CART-004 | TBD | Covered |
-| FR-023 | The system shall update the shopping cart contents after a product is removed. | TS-CART-005 | TBD | Covered |
-| FR-024 | The system shall allow users to continue shopping from the shopping cart. | TS-CART-006 | TBD | Covered |
-| FR-025 | The system shall allow users to proceed to checkout from the shopping cart. | TS-CART-007 | TBD | Covered |
-| FR-026 | The system shall display the correct number of items in the shopping cart. | TS-CART-008 | TBD | Covered |
-| FR-027 | The system shall display an empty shopping cart when no products have been added or all products have been removed. | TS-CART-009, TS-CART-010 | TBD | Covered |
-| FR-028 | The system shall allow users to access the Checkout page from the shopping cart. | TS-CHECKOUT-001 | TBD | Covered |
-| FR-029 | The system shall allow users to enter their first name on the Checkout page. | TS-CHECKOUT-002 | TBD | Covered |
-| FR-030 | The system shall allow users to enter their last name on the Checkout page. | TS-CHECKOUT-003 | TBD | Covered |
-| FR-031 | The system shall allow users to enter their postal code on the Checkout page. | TS-CHECKOUT-004 | TBD | Covered |
-| FR-032 | The system shall prevent users from proceeding when the first name field is empty. | TS-CHECKOUT-005 | TBD | Covered |
-| FR-033 | The system shall prevent users from proceeding when the last name field is empty. | TS-CHECKOUT-006 | TBD | Covered |
-| FR-034 | The system shall prevent users from proceeding when the postal code field is empty. | TS-CHECKOUT-007 | TBD | Covered |
-| FR-035 | The system shall allow users to proceed to the Order Overview page after entering the required checkout information. | TS-CHECKOUT-008 | TBD | Covered |
-| FR-036 | The system shall allow users to cancel the checkout process and return to the shopping cart. | TS-CHECKOUT-009 | TBD | Covered |
-| FR-037 | The system shall display all selected products on the Order Overview page. | TS-ORDER-OVERVIEW-001 | TBD | Covered |
-| FR-038 | The system shall display the name and price of each selected product on the Order Overview page. | TS-ORDER-OVERVIEW-002 | TBD | Covered |
-| FR-039 | The system shall calculate and display the correct item subtotal. | TS-ORDER-OVERVIEW-003 | TBD | Covered |
-| FR-040 | The system shall calculate and display the correct tax amount. | TS-ORDER-OVERVIEW-004 | TBD | Covered |
-| FR-041 | The system shall calculate and display the correct order total. | TS-ORDER-OVERVIEW-005 | TBD | Covered |
-| FR-042 | The system shall allow users to complete the purchase by clicking the Finish button. | TS-ORDER-OVERVIEW-006 | TBD | Covered |
-| FR-043 | The system shall allow users to cancel the order and return to the Products page. | TS-ORDER-OVERVIEW-007 | TBD | Covered |
-| FR-044 | The system shall display the Order Confirmation page after a successful purchase. | TS-ORDER-CONFIRMATION-001 | TBD | Covered |
-| FR-045 | The system shall display a success message after the order is completed. | TS-ORDER-CONFIRMATION-002 | TBD | Covered |
-| FR-046 | The system shall display the order completion details, including the confirmation message and order status. | TS-ORDER-CONFIRMATION-003 | TBD | Covered |
-| FR-047 | The system shall provide a Back Home button on the Order Confirmation page. | TS-ORDER-CONFIRMATION-004 | TBD | Covered |
-| FR-048 | The system shall allow users to return to the Products page by clicking the Back Home button. | TS-ORDER-CONFIRMATION-005 | TBD | Covered |
-| FR-049 | The system shall clear all purchased items from the shopping cart after a successful purchase. | TS-ORDER-CONFIRMATION-006 | TBD | Covered |
-| FR-050 | The system shall include a Logout option in the application menu. | TS-LOGOUT-001 | TBD | Covered |
-| FR-051 | The system shall allow users to log out of the application. | TS-LOGOUT-002 | TBD | Covered |
-| FR-052 | The system shall redirect users to the Login page after logout. | TS-LOGOUT-003 | TBD | Covered |
-| FR-053 | The system shall terminate the user's session after logout. | TS-LOGOUT-004 | TBD | Covered |
-| FR-054 | The system shall prevent users from accessing protected pages after logout. | TS-LOGOUT-005 | TBD | Covered |
+| FR-001 | The system shall allow users to log in using valid credentials. | TS-LOGIN-001 | TC-LOGIN-001 | Covered |
+| FR-002 | The system shall prevent login using invalid credentials. | TS-LOGIN-002 | TC-LOGIN-002 | Covered |
+| FR-003 | The system shall display an error message when invalid login credentials are entered. | TS-LOGIN-003 | TC-LOGIN-003 | Covered |
+| FR-004 | The system shall prevent login when the username field is empty. | TS-LOGIN-004 | TC-LOGIN-004 | Covered |
+| FR-005 | The system shall prevent login when the password field is empty. | TS-LOGIN-005 | TC-LOGIN-005 | Covered |
+| FR-006 | The system shall display the available products. | TS-PRODUCTS-001 | TC-PRODUCTS-001 | Covered |
+| FR-007 | The system shall display product names, images, and prices. | TS-PRODUCTS-002 | TC-PRODUCTS-002 | Covered |
+| FR-008 | The system shall allow users to sort products by name in ascending order. | TS-PRODUCTS-003 | TC-PRODUCTS-003 | Covered |
+| FR-009 | The system shall allow users to sort products by name in descending order. | TS-PRODUCTS-004 | TC-PRODUCTS-004 | Covered |
+| FR-010 | The system shall allow users to sort products by price in ascending order. | TS-PRODUCTS-005 | TC-PRODUCTS-005 | Covered |
+| FR-011 | The system shall allow users to sort products by price in descending order. | TS-PRODUCTS-006 | TC-PRODUCTS-006 | Covered |
+| FR-012 | The system shall allow users to add and remove products from the cart directly from the Products page and update the cart item count accordingly. | TS-PRODUCTS-007, TS-PRODUCTS-008 | TC-PRODUCTS-007, TC-PRODUCTS-008 | Covered |
+| FR-013 | The system shall allow users to open a product details page by clicking the product name. | TS-PRODUCT-DETAILS-001 | TC-PRODUCT-DETAILS-001 | Covered |
+| FR-014 | The system shall allow users to open a product details page by clicking the product image. | TS-PRODUCT-DETAILS-002 | TC-PRODUCT-DETAILS-002 | Covered |
+| FR-015 | The system shall display the selected product name, description, image, and price on the product details page. | TS-PRODUCT-DETAILS-003 | TC-PRODUCT-DETAILS-003 | Covered |
+| FR-016 | The system shall allow users to add or remove a product from the cart on the product details page. | TS-PRODUCT-DETAILS-005, TS-PRODUCT-DETAILS-006 | TC-PRODUCT-DETAILS-005, TC-PRODUCT-DETAILS-006 | Covered |
+| FR-017 | The system shall allow users to return to the Products page from the product details page. | TS-PRODUCT-DETAILS-007 | TC-PRODUCT-DETAILS-007 | Covered |
+| FR-018 | The system shall display the correct product information when a product is selected. | TS-PRODUCT-DETAILS-004 | TC-PRODUCT-DETAILS-004 | Covered |
+| FR-019 | The system shall allow users to open the shopping cart. | TS-CART-001 | TC-CART-001 | Covered |
+| FR-020 | The system shall display all products added to the shopping cart. | TS-CART-002 | TC-CART-002 | Covered |
+| FR-021 | The system shall display the name, description, and price of each product in the shopping cart. | TS-CART-003 | TC-CART-003 | Covered |
+| FR-022 | The system shall allow users to remove products from the shopping cart. | TS-CART-004 | TC-CART-004 | Covered |
+| FR-023 | The system shall update the shopping cart contents after a product is removed. | TS-CART-005 | TC-CART-005 | Covered |
+| FR-024 | The system shall allow users to continue shopping from the shopping cart. | TS-CART-006 | TC-CART-006 | Covered |
+| FR-025 | The system shall allow users to proceed to checkout from the shopping cart. | TS-CART-007 | TC-CART-007 | Covered |
+| FR-026 | The system shall display the correct number of items in the shopping cart. | TS-CART-008 | TC-CART-008 | Covered |
+| FR-027 | The system shall display an empty shopping cart when no products have been added or all products have been removed. | TS-CART-009, TS-CART-010 | TC-CART-009, TC-CART-010 | Covered |
+| FR-028 | The system shall allow users to access the Checkout page from the shopping cart. | TS-CHECKOUT-001 | TC-CHECKOUT-001 | Covered |
+| FR-029 | The system shall allow users to enter their first name on the Checkout page. | TS-CHECKOUT-002 | TC-CHECKOUT-002 | Covered |
+| FR-030 | The system shall allow users to enter their last name on the Checkout page. | TS-CHECKOUT-003 | TC-CHECKOUT-003 | Covered |
+| FR-031 | The system shall allow users to enter their postal code on the Checkout page. | TS-CHECKOUT-004 | TC-CHECKOUT-004 | Covered |
+| FR-032 | The system shall prevent users from proceeding when the first name field is empty. | TS-CHECKOUT-005 | TC-CHECKOUT-005 | Covered |
+| FR-033 | The system shall prevent users from proceeding when the last name field is empty. | TS-CHECKOUT-006 | TC-CHECKOUT-006 | Covered |
+| FR-034 | The system shall prevent users from proceeding when the postal code field is empty. | TS-CHECKOUT-007 | TC-CHECKOUT-007 | Covered |
+| FR-035 | The system shall allow users to proceed to the Order Overview page after entering the required checkout information. | TS-CHECKOUT-008 | TC-CHECKOUT-008 | Covered |
+| FR-036 | The system shall allow users to cancel the checkout process and return to the shopping cart. | TS-CHECKOUT-009 | TC-CHECKOUT-009 | Covered |
+| FR-037 | The system shall display all selected products on the Order Overview page. | TS-ORDER-OVERVIEW-001 | TC-ORDER-OVERVIEW-001 | Covered |
+| FR-038 | The system shall display the name and price of each selected product on the Order Overview page. | TS-ORDER-OVERVIEW-002 | TC-ORDER-OVERVIEW-002 | Covered |
+| FR-039 | The system shall calculate and display the correct item subtotal. | TS-ORDER-OVERVIEW-003 | TC-ORDER-OVERVIEW-003 | Covered |
+| FR-040 | The system shall calculate and display the correct tax amount. | TS-ORDER-OVERVIEW-004 | TC-ORDER-OVERVIEW-004 | Covered |
+| FR-041 | The system shall calculate and display the correct order total. | TS-ORDER-OVERVIEW-005 | TC-ORDER-OVERVIEW-005 | Covered |
+| FR-042 | The system shall allow users to complete the purchase by clicking the Finish button. | TS-ORDER-OVERVIEW-006 | TC-ORDER-OVERVIEW-006 | Covered |
+| FR-043 | The system shall allow users to cancel the order and return to the Products page. | TS-ORDER-OVERVIEW-007 | TC-ORDER-OVERVIEW-007 | Covered |
+| FR-044 | The system shall display the Order Confirmation page after a successful purchase. | TS-ORDER-CONFIRMATION-001 | TC-ORDER-CONFIRMATION-001 | Covered |
+| FR-045 | The system shall display a success message after the order is completed. | TS-ORDER-CONFIRMATION-002 | TC-ORDER-CONFIRMATION-002 | Covered |
+| FR-046 | The system shall display the order completion details, including the confirmation message and order status. | TS-ORDER-CONFIRMATION-003 | TC-ORDER-CONFIRMATION-003 | Covered |
+| FR-047 | The system shall provide a Back Home button on the Order Confirmation page. | TS-ORDER-CONFIRMATION-004 | TC-ORDER-CONFIRMATION-004 | Covered |
+| FR-048 | The system shall allow users to return to the Products page by clicking the Back Home button. | TS-ORDER-CONFIRMATION-005 | TC-ORDER-CONFIRMATION-005 | Covered |
+| FR-049 | The system shall clear all purchased items from the shopping cart after a successful purchase. | TS-ORDER-CONFIRMATION-006 | TC-ORDER-CONFIRMATION-006 | Covered |
+| FR-050 | The system shall include a Logout option in the application menu. | TS-LOGOUT-001 | TC-LOGOUT-001 | Covered |
+| FR-051 | The system shall allow users to log out of the application. | TS-LOGOUT-002 | TC-LOGOUT-002 | Covered |
+| FR-052 | The system shall redirect users to the Login page after logout. | TS-LOGOUT-003 | TC-LOGOUT-003 | Covered |
+| FR-053 | The system shall terminate the user's session after logout. | TS-LOGOUT-004 | TC-LOGOUT-004 | Covered |
+| FR-054 | The system shall prevent users from accessing protected pages after logout. | TS-LOGOUT-005 | TC-LOGOUT-005 | Covered |
 
 
 ## 5. Non-Functional Requirements
