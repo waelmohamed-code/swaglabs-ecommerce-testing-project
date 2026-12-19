@@ -145,24 +145,32 @@ The application should navigate back to the Products page.
 
 ---
 
+
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-PRODUCT-DETAILS-001 | The application should navigate to the Product Details page of the selected product. | The application successfully navigated to the Product Details page after clicking the product name. | Passed | |
+| TC-PRODUCT-DETAILS-002 | The application should navigate to the Product Details page of the selected product. | The application successfully navigated to the Product Details page after clicking the product image. | Passed | |
+| TC-PRODUCT-DETAILS-003 | The Product Details page should display the selected product's name, description, image, and price. | The Product Details page displayed the selected product's name, description, image, and price correctly. | Passed | |
+| TC-PRODUCT-DETAILS-004 | The product information displayed on the Product Details page should match the selected product's information on the Products page. | The product information on the Product Details page matched the information displayed on the Products page. | Passed | |
+| TC-PRODUCT-DETAILS-005 | The selected product should be added to the shopping cart, the button label should change to Remove, and the cart item count should increase accordingly. | The product was successfully added to the cart, the button label changed to Remove, and the cart item count increased. | Passed | |
+| TC-PRODUCT-DETAILS-006 | The selected product should be removed from the shopping cart, the button label should change to Add to cart, and the cart item count should decrease accordingly. | The product was successfully removed from the cart, the button label changed to Add to cart, and the cart item count decreased. | Passed | |
+| TC-PRODUCT-DETAILS-007 | The application should navigate back to the Products page. | The application successfully returned to the Products page after clicking the Back to products button. | Passed | |
 
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-PRODUCT-DETAILS-001 | Not Executed | Not Run | |
-| TC-PRODUCT-DETAILS-002 | Not Executed | Not Run | |
-| TC-PRODUCT-DETAILS-003 | Not Executed | Not Run | |
-| TC-PRODUCT-DETAILS-004 | Not Executed | Not Run | |
-| TC-PRODUCT-DETAILS-005 | Not Executed | Not Run | |
-| TC-PRODUCT-DETAILS-006 | Not Executed | Not Run | |
-| TC-PRODUCT-DETAILS-007 | Not Executed | Not Run | |
+
 
 ## 6. Summary
 
-A total of 7 test cases have been defined for the Product Details module.
+A total of 7 test cases were executed for the Product Details module.
 
-These test cases cover navigation to the Product Details page, product information display and verification, shopping cart operations, and returning to the Products page.
+- Total Test Cases: 7
+- Executed: 7
+- Passed: 7
+- Failed: 0
+- Blocked: 0
+- Pass Rate: 100%
 
-Test execution will be performed in a later phase.
+All executed test cases passed successfully, and the actual results matched the expected results.
+
+No defects were identified during the executed test cases.
