@@ -4,7 +4,7 @@
 
 This document defines the traceability between the functional and non-functional requirements of the Swag Labs application and their corresponding test scenarios and test cases.
 
-The Requirements Traceability Matrix (RTM) helps ensure that the defined requirements are linked to appropriate testing activities and that requirement coverage can be monitored throughout the project.
+The Requirements Traceability Matrix (RTM) helps ensure that all defined requirements are covered by the testing activities.
 
 ## 2. Objectives
 
@@ -16,13 +16,13 @@ The main objectives of the RTM are to:
 - Monitor test coverage throughout the project.
 - Support requirement verification and test completeness.
 
+
 ## 3. Traceability Matrix
 
-The following matrix establishes traceability between the application requirements, test scenarios, and test cases.
+The following matrix will be used to establish traceability between the application requirements, test scenarios, and test cases.
 
-The functional requirements have been mapped to their corresponding test scenarios and test cases.
+Each requirement will be mapped to its corresponding test scenarios and test cases to ensure complete test coverage.
 
-The non-functional requirements will be mapped after defining their corresponding test scenarios and test cases.
 
 ## 4. RTM Table
 
@@ -73,7 +73,7 @@ The non-functional requirements will be mapped after defining their correspondin
 | FR-043 | The system shall allow users to cancel the order and return to the Products page. | TS-ORDER-OVERVIEW-007 | TC-ORDER-OVERVIEW-007 | Covered |
 | FR-044 | The system shall display the Order Confirmation page after a successful purchase. | TS-ORDER-CONFIRMATION-001 | TC-ORDER-CONFIRMATION-001 | Covered |
 | FR-045 | The system shall display a success message after the order is completed. | TS-ORDER-CONFIRMATION-002 | TC-ORDER-CONFIRMATION-002 | Covered |
-| FR-046 | The system shall display the available order completion details, including the confirmation message and any order status information provided by the application. | TS-ORDER-CONFIRMATION-003 | TC-ORDER-CONFIRMATION-003 | Covered |
+| FR-046 | The system shall display the order completion details, including the confirmation message and order status. | TS-ORDER-CONFIRMATION-003 | TC-ORDER-CONFIRMATION-003 | Covered |
 | FR-047 | The system shall provide a Back Home button on the Order Confirmation page. | TS-ORDER-CONFIRMATION-004 | TC-ORDER-CONFIRMATION-004 | Covered |
 | FR-048 | The system shall allow users to return to the Products page by clicking the Back Home button. | TS-ORDER-CONFIRMATION-005 | TC-ORDER-CONFIRMATION-005 | Covered |
 | FR-049 | The system shall clear all purchased items from the shopping cart after a successful purchase. | TS-ORDER-CONFIRMATION-006 | TC-ORDER-CONFIRMATION-006 | Covered |
@@ -83,13 +83,14 @@ The non-functional requirements will be mapped after defining their correspondin
 | FR-053 | The system shall terminate the user's session after logout. | TS-LOGOUT-004 | TC-LOGOUT-004 | Covered |
 | FR-054 | The system shall prevent users from accessing protected pages after logout. | TS-LOGOUT-005 | TC-LOGOUT-005 | Covered |
 
-## 5. Non-Functional Requirements
 
+## 5. Non-Functional Requirements
 | Requirement ID | Requirement Description | Test Scenario ID | Test Case ID | Coverage Status |
 |---|---|---|---|---|
 | NFR-001 | The application should provide a consistent and understandable user interface. | TBD | TBD | Not Covered Yet |
 | NFR-002 | The application should display clear validation and error messages. | TBD | TBD | Not Covered Yet |
 | NFR-003 | The application should allow users to navigate between the main application pages without unexpected errors. | TBD | TBD | Not Covered Yet |
+
 
 ## 6. RTM Summary
 
@@ -99,20 +100,6 @@ The Requirements Traceability Matrix currently includes:
 - 3 Non-Functional Requirements (NFRs).
 - 57 Total Requirements.
 
-### Functional Requirements Coverage
+Test Scenario IDs and Test Case IDs are currently marked as TBD because the corresponding test scenarios and test cases have not yet been created.
 
-- Total Functional Requirements: 54
-- Requirements Mapped to Test Scenarios: 54
-- Requirements Mapped to Test Cases: 54
-- Functional Requirements Traceability Coverage: 100%
-
-### Non-Functional Requirements Coverage
-
-- Total Non-Functional Requirements: 3
-- Requirements Mapped to Test Scenarios: 0
-- Requirements Mapped to Test Cases: 0
-- Coverage Status: Not Covered Yet
-
-Non-Functional Requirements coverage will be updated after defining the corresponding test scenarios and test cases.
-
-**Note:** The Covered status indicates that a requirement is linked to corresponding test scenarios and test cases. It does not necessarily mean that the related test cases have been executed successfully.
+Requirements coverage will be updated as test scenarios and test cases are developed and mapped to the defined requirements.
