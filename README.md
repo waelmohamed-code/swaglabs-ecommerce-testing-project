@@ -94,9 +94,9 @@ swaglabs-ecommerce-testing-project/
 
 - [x] Project setup and repository creation.
 - [x] Initial project overview documentation.
-- [ ] Application analysis.
-- [ ] Requirements documentation.
-- [ ] Test planning and test case design.
+- [x] Application analysis.
+- [x] Requirements documentation.
+- [x] Test planning and test case design.
 - [ ] Manual test execution.
 - [ ] Bug reporting.
 - [ ] Automation test implementation.
