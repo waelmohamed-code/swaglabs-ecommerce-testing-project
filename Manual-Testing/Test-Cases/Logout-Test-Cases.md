@@ -109,20 +109,22 @@ The application should prevent access to protected pages after logout and redire
 
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
-
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-LOGOUT-001 | Not Executed | Not Run | |
-| TC-LOGOUT-002 | Not Executed | Not Run | |
-| TC-LOGOUT-003 | Not Executed | Not Run | |
-| TC-LOGOUT-004 | Not Executed | Not Run | |
-| TC-LOGOUT-005 | Not Executed | Not Run | |
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-LOGOUT-001 | The Logout option should be visible and available in the application menu. | The Logout option was available in the application menu. | Passed | |
+| TC-LOGOUT-002 | The application should successfully log out the user. | The application successfully logged out the user. | Passed | |
+| TC-LOGOUT-003 | The application should redirect the user to the Login page after logout. | The application redirected the user to the Login page after logout. | Passed | |
+| TC-LOGOUT-004 | The user's authenticated session should be terminated, and the application should require the user to log in again before accessing protected pages. | The application redirected the user to the Login page when attempting to access a protected page after logout. | Passed | |
+| TC-LOGOUT-005 | The application should prevent access to protected pages after logout and redirect the user to the Login page or require authentication. | Direct access to protected pages was restricted, and the application redirected the user to the Login page. | Passed | Browser Back button behavior was not separately recorded. |
 
 ## 6. Summary
 
-A total of 5 test cases have been defined for the Logout module.
+- Total Test Cases: 5
+- Executed Test Cases: 5
+- Passed: 5
+- Failed: 0
+- Blocked: 0
+- Not Executed: 0
+- Pass Rate: 100%
 
-These test cases cover logout availability, successful logout, redirection to the Login page, session termination, and access restrictions after logout.
-
-Test execution will be performed in a later phase.
+All executed test cases passed successfully. The application provided a Logout option, successfully terminated the user's authenticated session, redirected the user to the Login page, and restricted access to protected pages after logout.
