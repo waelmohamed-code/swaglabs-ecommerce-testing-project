@@ -124,22 +124,27 @@ The system should prevent login and display a validation message indicating that
 
 ---
 
+
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-LOGIN-001 | User should be redirected to the Products page. | User was successfully logged in and redirected to the Products page. | Passed | |
+| TC-LOGIN-002 | Login should be rejected and an error message should be displayed. | The application rejected the invalid credentials and displayed an error message. | Passed | Error message: "Epic sadface: Username and password do not match any user in this service". |
+| TC-LOGIN-003 | The expected error message should be displayed for invalid credentials. | The application displayed the expected error message. | Passed | Message matched the expected result. |
+| TC-LOGIN-004 | Login should be prevented and a username validation message should be displayed. | The application displayed "Epic sadface: Username is required". | Passed | |
+| TC-LOGIN-005 | Login should be prevented and a password validation message should be displayed. | The application displayed "Epic sadface: Password is required". | Passed | |
 
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-LOGIN-001 | Not Executed | Not Run | |
-| TC-LOGIN-002 | Not Executed | Not Run | |
-| TC-LOGIN-003 | Not Executed | Not Run | |
-| TC-LOGIN-004 | Not Executed | Not Run | |
-| TC-LOGIN-005 | Not Executed | Not Run | |
 
 ## 6. Summary
 
-A total of 5 test cases have been defined for the Login module.
+A total of 5 test cases were executed for the Login module.
 
-These test cases cover valid login, invalid credentials, and empty field validation.
+- Total Test Cases: 5
+- Executed: 5
+- Passed: 5
+- Failed: 0
+- Blocked: 0
+- Pass Rate: 100%
 
-Test execution will be performed in a later phase.
+All executed test cases passed successfully, and the actual results matched the expected results.
