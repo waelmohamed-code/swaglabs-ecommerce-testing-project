@@ -126,21 +126,25 @@ All purchased items should be cleared from the shopping cart after the successfu
 
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
-
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-ORDER-CONFIRMATION-001 | Not Executed | Not Run | |
-| TC-ORDER-CONFIRMATION-002 | Not Executed | Not Run | |
-| TC-ORDER-CONFIRMATION-003 | Not Executed | Not Run | |
-| TC-ORDER-CONFIRMATION-004 | Not Executed | Not Run | |
-| TC-ORDER-CONFIRMATION-005 | Not Executed | Not Run | |
-| TC-ORDER-CONFIRMATION-006 | Not Executed | Not Run | |
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-ORDER-CONFIRMATION-001 | The application should navigate to the Order Confirmation page after a successful purchase. | The application successfully navigated to the Order Confirmation page after completing the purchase. | Passed | |
+| TC-ORDER-CONFIRMATION-002 | The application should display a clear success message confirming that the order has been completed. | The application displayed a success message confirming that the order was completed successfully. | Passed | |
+| TC-ORDER-CONFIRMATION-003 | The application should display the available order completion information, including the confirmation message and any order status information provided by the application. | The Order Confirmation page displayed the order completion message and available confirmation information. | Passed | |
+| TC-ORDER-CONFIRMATION-004 | The Back Home button should be visible and available on the Order Confirmation page. | Not Executed | Not Run | Pending verification. |
+| TC-ORDER-CONFIRMATION-005 | The application should navigate back to the Products page after clicking the Back Home button. | Not Executed | Not Run | Pending verification. |
+| TC-ORDER-CONFIRMATION-006 | All purchased items should be cleared from the shopping cart after the successful purchase. | All purchased items were cleared from the shopping cart after the successful purchase. | Passed | |
 
 ## 6. Summary
 
-A total of 6 test cases have been defined for the Order Confirmation module.
+- Total Test Cases: 6
+- Executed Test Cases: 4
+- Passed: 4
+- Failed: 0
+- Blocked: 0
+- Not Executed: 2
+- Pass Rate: 100% (Executed Test Cases)
 
-These test cases cover order confirmation display, success messages, order completion information, Back Home button availability, navigation to the Products page, and shopping cart clearance after a successful purchase.
+The executed test cases passed successfully. The Order Confirmation page displayed the order completion message, and the shopping cart was cleared after the purchase.
 
-Test execution will be performed in a later phase.
+The Back Home button display and navigation tests are pending verification.
