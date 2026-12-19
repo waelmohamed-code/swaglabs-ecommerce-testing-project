@@ -204,26 +204,35 @@ The application should cancel the checkout process and return the user to the Sh
 
 ---
 
+
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-CHECKOUT-001 | The application should navigate to the Checkout Information page. | The application successfully navigated to the Checkout Information page from the shopping cart. | Passed | |
+| TC-CHECKOUT-002 | The First Name field should accept and display the entered value. | The First Name field accepted and displayed the entered value successfully. | Passed | |
+| TC-CHECKOUT-003 | The Last Name field should accept and display the entered value. | The Last Name field accepted and displayed the entered value successfully using standard_user. | Passed | |
+| TC-CHECKOUT-004 | The Postal Code field should accept and display the entered value. | The Postal Code field accepted and displayed the entered value successfully. | Passed | |
+| TC-CHECKOUT-005 | The application should prevent the user from proceeding and display a validation message indicating that the First Name field is required. | The application prevented progression and displayed the expected First Name validation message. | Passed | |
+| TC-CHECKOUT-006 | The application should prevent the user from proceeding and display a validation message indicating that the Last Name field is required. | The application prevented progression and displayed the expected Last Name validation message using standard_user. | Passed | |
+| TC-CHECKOUT-007 | The application should prevent the user from proceeding and display a validation message indicating that the Postal Code field is required. | Not Executed | Not Executed | Pending verification. |
+| TC-CHECKOUT-008 | The application should accept the entered information and navigate to the Order Overview page. | The application accepted the checkout information and successfully navigated to the Order Overview page. | Passed | |
+| TC-CHECKOUT-009 | The application should cancel the checkout process and return the user to the Shopping Cart page. | Not Executed | Not Executed | Pending verification. |
 
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-CHECKOUT-001 | Not Executed | Not Run | |
-| TC-CHECKOUT-002 | Not Executed | Not Run | |
-| TC-CHECKOUT-003 | Not Executed | Not Run | |
-| TC-CHECKOUT-004 | Not Executed | Not Run | |
-| TC-CHECKOUT-005 | Not Executed | Not Run | |
-| TC-CHECKOUT-006 | Not Executed | Not Run | |
-| TC-CHECKOUT-007 | Not Executed | Not Run | |
-| TC-CHECKOUT-008 | Not Executed | Not Run | |
-| TC-CHECKOUT-009 | Not Executed | Not Run | |
+
 
 ## 6. Summary
 
 A total of 9 test cases have been defined for the Checkout module.
 
-These test cases cover checkout access, customer information input, empty field validation, navigation to the Order Overview page, and checkout cancellation.
+- Total Test Cases: 9
+- Executed: 7
+- Passed: 7
+- Failed: 0
+- Blocked: 0
+- Not Executed: 2
+- Pass Rate (Executed Test Cases): 100%
 
-Test execution will be performed in a later phase.
+All 7 executed test cases passed successfully, and the actual results matched the expected results.
+
+Two test cases remain pending execution.
