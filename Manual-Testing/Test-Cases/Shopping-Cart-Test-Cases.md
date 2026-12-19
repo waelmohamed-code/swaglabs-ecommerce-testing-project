@@ -193,27 +193,35 @@ All products should be removed, and the shopping cart should be empty.
 
 ---
 
+
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-CART-001 | The application should navigate to the Shopping Cart page. | The application successfully navigated to the Shopping Cart page. | Passed | |
+| TC-CART-002 | All products added to the shopping cart should be displayed. | All products added to the shopping cart were displayed correctly. | Passed | |
+| TC-CART-003 | The shopping cart should display the correct name, description, and price for each added product. | Product names, descriptions, and prices were displayed correctly in the shopping cart. | Passed | |
+| TC-CART-004 | The selected product should be removed from the shopping cart. | The selected product was successfully removed from the shopping cart. | Passed | |
+| TC-CART-005 | The removed product should no longer appear in the cart, while the other products should remain displayed. | The removed product disappeared from the cart, while the remaining products were displayed correctly. | Passed | |
+| TC-CART-006 | The application should navigate back to the Products page. | The application successfully returned to the Products page after clicking Continue Shopping. | Passed | |
+| TC-CART-007 | The application should navigate to the Checkout Information page. | The application successfully navigated to the Checkout Information page. | Passed | |
+| TC-CART-008 | The shopping cart item count should accurately reflect the number of products currently added to the cart after each operation. | The shopping cart item count was updated correctly after adding and removing products. | Passed | |
+| TC-CART-009 | The shopping cart should be empty and should not display any products. | The Shopping Cart page displayed no products when no items had been added. | Passed | |
+| TC-CART-010 | All products should be removed, and the shopping cart should be empty. | All products were successfully removed, and the shopping cart contained no products. | Passed | |
 
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-CART-001 | Not Executed | Not Run | |
-| TC-CART-002 | Not Executed | Not Run | |
-| TC-CART-003 | Not Executed | Not Run | |
-| TC-CART-004 | Not Executed | Not Run | |
-| TC-CART-005 | Not Executed | Not Run | |
-| TC-CART-006 | Not Executed | Not Run | |
-| TC-CART-007 | Not Executed | Not Run | |
-| TC-CART-008 | Not Executed | Not Run | |
-| TC-CART-009 | Not Executed | Not Run | |
-| TC-CART-010 | Not Executed | Not Run | |
+
 
 ## 6. Summary
 
-A total of 10 test cases have been defined for the Shopping Cart module.
+A total of 10 test cases were executed for the Shopping Cart module.
 
-These test cases cover cart access, product display, product removal, cart updates, navigation, checkout access, item count, and empty cart conditions.
+- Total Test Cases: 10
+- Executed: 10
+- Passed: 10
+- Failed: 0
+- Blocked: 0
+- Pass Rate: 100%
 
-Test execution will be performed in a later phase.
+All executed test cases passed successfully, and the actual results matched the expected results.
+
+No defects were identified during the executed test cases.
