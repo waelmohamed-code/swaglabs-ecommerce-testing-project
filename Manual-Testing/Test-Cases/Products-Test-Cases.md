@@ -28,9 +28,8 @@ The test cases are derived from the previously defined Products Test Scenarios a
 
 **Test Steps:**
 
-1. Log in to the application using valid credentials.
-2. Observe the Products page.
-3. Verify that the available products are displayed.
+1. Observe the Products page.
+2. Verify that the available products are displayed.
 
 **Expected Result:**
 
@@ -164,25 +163,30 @@ The selected product should be removed from the shopping cart, the button label 
 
 ---
 
+
 ## 5. Test Execution Results
 
-Test execution results will be recorded after executing the test cases against the application.
+| Test Case ID | Expected Result | Actual Result | Status | Comments |
+|---|---|---|---|---|
+| TC-PRODUCTS-001 | The Products page should display the available products. | The Products page displayed the available products successfully. | Passed | |
+| TC-PRODUCTS-002 | Each displayed product should have the correct name, image, and price. | Product names, images, and prices were displayed correctly. | Passed | |
+| TC-PRODUCTS-003 | Products should be displayed in alphabetical order from A to Z. | Products were sorted successfully in alphabetical order from A to Z. | Passed | |
+| TC-PRODUCTS-004 | Products should be displayed in alphabetical order from Z to A. | Products were sorted successfully in alphabetical order from Z to A. | Passed | |
+| TC-PRODUCTS-005 | Products should be displayed in ascending order based on their prices, from lowest to highest. | Products were sorted successfully by price from lowest to highest. | Passed | |
+| TC-PRODUCTS-006 | Products should be displayed in descending order based on their prices, from highest to lowest. | Products were sorted successfully by price from highest to lowest. | Passed | |
+| TC-PRODUCTS-007 | The selected product should be added to the shopping cart, the button label should change to Remove, and the cart item count should increase accordingly. | The product was added successfully, the button label changed to Remove, and the cart item count increased. | Passed | |
+| TC-PRODUCTS-008 | The selected product should be removed from the shopping cart, the button label should change to Add to cart, and the cart item count should decrease accordingly. | The product was removed successfully, the button label changed to Add to cart, and the cart item count decreased. | Passed | |
 
-| Test Case ID | Actual Result | Status | Comments |
-|---|---|---|---|
-| TC-PRODUCTS-001 | Not Executed | Not Run | |
-| TC-PRODUCTS-002 | Not Executed | Not Run | |
-| TC-PRODUCTS-003 | Not Executed | Not Run | |
-| TC-PRODUCTS-004 | Not Executed | Not Run | |
-| TC-PRODUCTS-005 | Not Executed | Not Run | |
-| TC-PRODUCTS-006 | Not Executed | Not Run | |
-| TC-PRODUCTS-007 | Not Executed | Not Run | |
-| TC-PRODUCTS-008 | Not Executed | Not Run | |
 
 ## 6. Summary
 
-A total of 8 test cases have been defined for the Products / Inventory module.
+A total of 8 test cases were executed for the Products / Inventory module.
 
-These test cases cover product display, product information, sorting by name and price, and adding or removing products from the shopping cart.
+- Total Test Cases: 8
+- Executed: 8
+- Passed: 8
+- Failed: 0
+- Blocked: 0
+- Pass Rate: 100%
 
-Test execution will be performed in a later phase.
+All executed test cases passed successfully, and the actual results matched the expected results.
