@@ -102,7 +102,7 @@ These results represent the latest confirmed execution of the three implemented 
 
 ## 9. Project Structure
 
-``text
+```text
 swaglabs-ecommerce-testing-project/
 |
 |-- README.md
@@ -150,5 +150,57 @@ swaglabs-ecommerce-testing-project/
                     |-- LoginTest.java
                     |-- ProductsTest.java
                     |-- ProductDetailsTest.java
+```
 
+## 10. Running Automation Tests
 
+### Prerequisites
+
+Make sure the following tools are installed:
+
+- Java JDK 21
+- Apache Maven
+- Google Chrome
+
+### Run All Implemented Tests
+
+Navigate to the Automation-Testing directory and execute:
+
+```bash
+mvn clean test
+```
+
+### Run Individual Test Classes
+
+```bash
+mvn -Dtest=LoginTest test
+mvn -Dtest=ProductsTest test
+mvn -Dtest=ProductDetailsTest test
+```
+
+## 11. Current Project Status
+
+- [x] Repository Setup
+- [x] Application Analysis
+- [x] Requirements Documentation
+- [x] Test Planning
+- [x] Requirements Traceability Matrix
+- [x] Manual Test Scenarios
+- [x] Manual Test Cases
+- [x] Login Automation
+- [x] Products Automation
+- [x] Product Details Automation
+- [ ] Remaining Modules Automation
+- [ ] Complete Regression Testing
+- [ ] Final Test Documentation Review
+
+## 12. Future Improvements
+
+- Extend automation coverage to the remaining modules.
+- Improve test organization and maintainability.
+- Add automated test reporting.
+- Integrate the project with a CI/CD pipeline.
+
+---
+
+**Project Status:** In Progress
