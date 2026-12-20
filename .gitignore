@@ -2,3 +2,6 @@
 
 # Maven build output
 Automation-Testing/target/
+
+# Backup files
+*.bak
