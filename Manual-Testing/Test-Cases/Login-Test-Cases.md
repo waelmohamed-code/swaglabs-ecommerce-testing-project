@@ -11,7 +11,7 @@ The test cases are derived from the previously defined Login Test Scenarios and 
 - Application: Swag Labs
 - URL: https://www.saucedemo.com/
 - Browser: Google Chrome
-- Test Type: Manual Testing
+- Test Type: Manual and Automation Testing
 
 ## 3. Test Data
 
@@ -125,6 +125,46 @@ The system should prevent login and display a validation message indicating that
 ---
 
 
+
+### TC-LOGIN-006: Login with Empty Username and Password
+
+- **Test Scenario ID:** TS-LOGIN-006
+- **Preconditions:** The user is on the Login page.
+- **Test Data:**
+  - Username: Empty
+  - Password: Empty
+
+**Test Steps:**
+
+1. Leave the Username field empty.
+2. Leave the Password field empty.
+3. Click the Login button.
+
+**Expected Result:**
+
+The system should prevent login and display the validation message indicating that the username is required.
+
+---
+
+### TC-LOGIN-007: Login with Locked Out User
+
+- **Test Scenario ID:** TS-LOGIN-007
+- **Preconditions:** The user is on the Login page.
+- **Test Data:**
+  - Username: locked_out_user
+  - Password: secret_sauce
+
+**Test Steps:**
+
+1. Enter `locked_out_user` in the Username field.
+2. Enter `secret_sauce` in the Password field.
+3. Click the Login button.
+
+**Expected Result:**
+
+The system should prevent login and display the locked-out user error message.
+
+---
 ## 5. Test Execution Results
 
 | Test Case ID | Expected Result | Actual Result | Status | Comments |
@@ -136,7 +176,28 @@ The system should prevent login and display a validation message indicating that
 | TC-LOGIN-005 | Login should be prevented and a password validation message should be displayed. | The application displayed "Epic sadface: Password is required". | Passed | |
 
 
-## 6. Summary
+## 6. Automation Test Execution Results
+
+The following results were obtained by executing the Login automation tests using Selenium WebDriver, Java, and TestNG.
+
+| Test Case ID | Scenario | Actual Result | Status |
+|---|---|---|---|
+| TC-LOGIN-001 | Valid Login | User was successfully logged in and redirected to the Products page. | Passed |
+| TC-LOGIN-002 | Invalid Password | The application displayed the expected invalid credentials error message. | Passed |
+| TC-LOGIN-003 | Invalid Username | The application displayed the expected invalid credentials error message. | Passed |
+| TC-LOGIN-004 | Empty Username | The application displayed "Epic sadface: Username is required". | Passed |
+| TC-LOGIN-005 | Empty Password | The application displayed "Epic sadface: Password is required". | Passed |
+| TC-LOGIN-006 | Empty Username and Password | The application displayed "Epic sadface: Username is required". | Passed |
+| TC-LOGIN-007 | Locked Out User | The application displayed "Epic sadface: Sorry, this user has been locked out." | Passed |
+
+**Automation Execution Summary:**
+
+- Total Automated Test Cases: 7
+- Passed: 7
+- Failed: 0
+- Skipped: 0
+- Pass Rate: 100%
+## 7. Summary
 
 A total of 5 test cases were executed for the Login module.
 

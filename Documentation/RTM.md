@@ -33,6 +33,7 @@ The non-functional requirements will be mapped after defining their correspondin
 | FR-003 | The system shall display an error message when invalid login credentials are entered. | TS-LOGIN-003 | TC-LOGIN-003 | Covered |
 | FR-004 | The system shall prevent login when the username field is empty. | TS-LOGIN-004 | TC-LOGIN-004 | Covered |
 | FR-005 | The system shall prevent login when the password field is empty. | TS-LOGIN-005 | TC-LOGIN-005 | Covered |
+| FR-055 | The system shall prevent locked-out users from logging in. | TS-LOGIN-007 | TC-LOGIN-007 | Covered |
 | FR-006 | The system shall display the available products. | TS-PRODUCTS-001 | TC-PRODUCTS-001 | Covered |
 | FR-007 | The system shall display product names, images, and prices. | TS-PRODUCTS-002 | TC-PRODUCTS-002 | Covered |
 | FR-008 | The system shall allow users to sort products by name in ascending order. | TS-PRODUCTS-003 | TC-PRODUCTS-003 | Covered |

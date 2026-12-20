@@ -34,6 +34,7 @@ These requirements will serve as the basis for test scenario design, test case d
 | FR-003 | The system shall display an appropriate error message when invalid login credentials are provided. |
 | FR-004 | The system shall prevent users from logging in when the username field is empty. |
 | FR-005 | The system shall prevent users from logging in when the password field is empty. |
+| FR-055 | The system shall prevent locked-out users from logging in. |
 
 
 ### 3.2 Products / Inventory Module

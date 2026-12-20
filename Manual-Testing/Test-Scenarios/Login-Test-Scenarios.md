@@ -15,6 +15,8 @@ The test scenarios are derived from the functional requirements defined in the R
 | TS-LOGIN-003 | Verify that an appropriate error message is displayed when invalid credentials are entered. | FR-003 | The system should display a clear error message. |
 | TS-LOGIN-004 | Verify that the system prevents login when the username field is empty. | FR-004 | The user should not be allowed to log in, and an appropriate validation message should be displayed. |
 | TS-LOGIN-005 | Verify that the system prevents login when the password field is empty. | FR-005 | The user should not be allowed to log in, and an appropriate validation message should be displayed. |
+| TS-LOGIN-006 | Verify that the system prevents login when both username and password fields are empty. | FR-004, FR-005 | The user should not be allowed to log in, and a username validation message should be displayed. |
+| TS-LOGIN-007 | Verify that the system prevents a locked-out user from logging in. | FR-055 | The user should not be allowed to log in, and a locked-out account error message should be displayed. |
 
 ## 3. Test Scenario Summary
 
